@@ -40,6 +40,8 @@ productivity-management-system/
 │   ├── Test_Cases.md        # test cases and results
 │   ├── Report.md            # final project report (Markdown)
 │   ├── Report.pdf           # printable PDF version with charts
+│   ├── Screenshots.md       # all code and output screenshots
+│   ├── screenshots/         # code and terminal screenshots
 │   ├── demo_inputs/         # inputs used for each demo
 │   └── output_traces/       # real terminal output for each feature
 ├── requirements.txt
@@ -165,6 +167,29 @@ Select option **7** to create these charts. They are saved in the `charts/` fold
 ### Task completion over time
 
 ![Task completion over time](charts/completion_trend.png)
+
+---
+
+## Screenshots
+
+### Main menu and program loop
+
+![Main menu loop](docs/screenshots/code_01_main.png)
+
+### Add task code
+
+![Add task function](docs/screenshots/code_02_add_task.png)
+
+### View all tasks output
+
+![View all tasks output](docs/screenshots/output_01_view_tasks.png)
+
+### Productivity report output
+
+![Productivity report output](docs/screenshots/output_02_report.png)
+
+All code and output screenshots are available in
+[`docs/Screenshots.md`](docs/Screenshots.md).
 
 ---
 

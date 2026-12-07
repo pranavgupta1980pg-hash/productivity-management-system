@@ -186,6 +186,7 @@ The repository contains:
 - Source code: `main.py`, `task_manager.py`, `analysis.py`
 - Sample records: `data/tasks.csv`
 - Chart images: `charts/*.png`
+- Code and output screenshots: `docs/screenshots/`
 - Terminal evidence: `docs/output_traces/`
 - Test inputs: `docs/demo_inputs/`
 - Planning document: `docs/Phase1_Plan.md`
@@ -237,3 +238,39 @@ when the data file has a problem.
 
 The project also helped in practising functions, dictionaries, loops, file
 handling, date validation and basic data analysis in one connected application.
+
+---
+
+## Appendix A - Code Screenshots
+
+### Main menu loop
+
+![Main menu loop](screenshots/code_01_main.png)
+
+The `main()` function loads the saved tasks, shows the menu and calls the
+function selected by the user.
+
+### Add task
+
+![Add task function](screenshots/code_02_add_task.png)
+
+The `add_task()` function asks for every field, validates the input and saves
+the new record in the CSV file.
+
+---
+
+## Appendix B - Output Screenshots
+
+### View all tasks
+
+![View all tasks output](screenshots/output_01_view_tasks.png)
+
+The task table shows the ID, name, category, priority, due date, status and
+completion date for every record.
+
+### Productivity report
+
+![Productivity report output](screenshots/output_02_report.png)
+
+The report shows 10 tasks, a 40% completion rate and the category and priority
+breakdowns.
