@@ -38,7 +38,8 @@ productivity-management-system/
 ├── docs/
 │   ├── Phase1_Plan.md       # planning document
 │   ├── Test_Cases.md        # test cases and results
-│   ├── Report.md            # final project report
+│   ├── Report.md            # final project report (Markdown)
+│   ├── Report.pdf           # printable PDF version with charts
 │   ├── demo_inputs/         # inputs used for each demo
 │   └── output_traces/       # real terminal output for each feature
 ├── requirements.txt
@@ -201,7 +202,16 @@ input file next to each output trace to see what was entered.
 | Phase 2 – Implementation | Add, view, search, update, delete and CSV save/load | `main.py`, `task_manager.py`, traces 01–05 |
 | Phase 3 – Analysis | Pandas summary, insights and four Matplotlib charts | `analysis.py`, `charts/`, traces 06–07 |
 | Phase 4 – Testing | Valid, invalid and boundary tests with exception handling | [`docs/Test_Cases.md`](docs/Test_Cases.md), traces 08–14 |
-| Phase 5 – Final | README, report, sample records, charts and output traces | [`docs/Report.md`](docs/Report.md) |
+| Phase 5 – Final | README, report, sample records, charts and output traces | [`docs/Report.md`](docs/Report.md), [`docs/Report.pdf`](docs/Report.pdf) |
+
+---
+
+## Report
+
+The final report is available in two formats:
+
+- [Report.md](docs/Report.md) – easy to read on GitHub
+- [Report.pdf](docs/Report.pdf) – printable version with page numbers and charts
 
 ---
 
