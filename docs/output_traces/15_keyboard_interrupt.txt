@@ -1,0 +1,17 @@
+Welcome to the Productivity Management System!
+Loaded 10 task(s) from data/tasks.csv.
+
+====================================
+     PRODUCTIVITY MANAGEMENT SYSTEM
+====================================
+1. Add New Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Search Task
+6. View Productivity Report
+7. Generate Charts
+8. Exit
+
+
+Program stopped by the user. Goodbye!

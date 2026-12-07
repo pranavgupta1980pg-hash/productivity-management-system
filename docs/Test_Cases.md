@@ -26,7 +26,7 @@ The input files are in `docs/demo_inputs/` and the real terminal output is in
 | TC18 | Boundary: Completed with blank completion date | Status `Completed`, blank date | Today's date is filled in | Completed On = `2026-12-07` | Pass |
 | TC19 | Data file has wrong columns | Header with only `id,name,priority` | Missing columns are reported; program starts empty | Missing columns listed, 0 tasks loaded | Pass |
 | TC20 | Data file is read-only | Make `tasks.csv` read-only, add a task | Permission error; task is not saved | "permission denied while saving" and task rolled back | Pass |
-| TC21 | Press Ctrl+C while running | Ctrl+C at the menu | Program exits without a traceback | "Program stopped by the user. Goodbye!" | Pass (code) |
+| TC21 | Press Ctrl+C while running | Ctrl+C at the menu | Program exits without a traceback | "Program stopped by the user. Goodbye!" | Pass |
 
 ## Boundary and Invalid Inputs Covered
 
@@ -57,3 +57,4 @@ The input files are in `docs/demo_inputs/` and the real terminal output is in
 | TC15 | `docs/output_traces/10_corrupt_file.txt` |
 | TC19 | `docs/output_traces/13_wrong_columns.txt` |
 | TC20 | `docs/output_traces/14_permission_error.txt` |
+| TC21 | `docs/output_traces/15_keyboard_interrupt.txt` |

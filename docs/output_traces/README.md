@@ -24,3 +24,4 @@ Open the matching input file to see exactly what was entered.
 | `12_delete_cancel.txt` | Delete cancelled by the user |
 | `13_wrong_columns.txt` | CSV file with the wrong header |
 | `14_permission_error.txt` | Read-only data file; save fails safely |
+| `15_keyboard_interrupt.txt` | Ctrl+C stops the program without a traceback |
