@@ -1,0 +1,64 @@
+Welcome to the Productivity Management System!
+Loaded 10 task(s) from data/tasks.csv.
+
+====================================
+     PRODUCTIVITY MANAGEMENT SYSTEM
+====================================
+1. Add New Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Search Task
+6. View Productivity Report
+7. Generate Charts
+8. Exit
+Enter your choice (1-8): Invalid menu choice. Please enter a number from 1 to 8.
+
+====================================
+     PRODUCTIVITY MANAGEMENT SYSTEM
+====================================
+1. Add New Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Search Task
+6. View Productivity Report
+7. Generate Charts
+8. Exit
+Enter your choice (1-8): Invalid menu choice. Please enter a number from 1 to 8.
+
+====================================
+     PRODUCTIVITY MANAGEMENT SYSTEM
+====================================
+1. Add New Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Search Task
+6. View Productivity Report
+7. Generate Charts
+8. Exit
+Enter your choice (1-8): 
+--- ADD NEW TASK ---
+Task name: This field cannot be empty. Please try again.
+Task name: Description (optional): Options: Academic, Personal, Project, Other
+Category: Invalid choice. Please type one of the options shown above.
+Category: Options: High, Medium, Low
+Priority: Invalid choice. Please type one of the options shown above.
+Priority: Due date (YYYY-MM-DD): Invalid date. Please use YYYY-MM-DD (example: 2026-12-10).
+Due date (YYYY-MM-DD): Options: Pending, In Progress, Completed
+Status (blank = Pending): Task added successfully. Task ID: 11
+
+====================================
+     PRODUCTIVITY MANAGEMENT SYSTEM
+====================================
+1. Add New Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Search Task
+6. View Productivity Report
+7. Generate Charts
+8. Exit
+Enter your choice (1-8): 
+Thank you for using the Productivity Management System. Goodbye!

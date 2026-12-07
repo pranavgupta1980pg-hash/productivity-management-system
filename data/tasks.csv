@@ -1,0 +1,11 @@
+task_id,name,description,category,priority,due_date,status,completed_on
+1,Complete Python assignment,Submit the Python file handling assignment.,Academic,High,2026-12-05,Completed,2026-12-04
+2,Prepare for Maths test,Revise chapters 1 to 5 for the Maths test.,Academic,High,2026-12-06,Pending,
+3,Complete ML project,Finish data cleaning and model training.,Project,Medium,2026-12-08,In Progress,
+4,Read a book,Read two chapters of the novel.,Personal,Low,2026-12-10,Pending,
+5,Revise SQL,Practice joins group by and subqueries.,Academic,Medium,2026-12-07,Completed,2026-12-06
+6,Submit English record,Complete the English lab record.,Academic,Low,2026-12-09,Pending,
+7,Update portfolio website,Add projects and resume to the website.,Project,High,2026-12-12,In Progress,
+8,Morning exercise,30 minutes of exercise in the morning.,Personal,Medium,2026-12-06,Completed,2026-12-06
+9,Practice DSA problems,Solve five array and string problems.,Academic,High,2026-12-11,Pending,
+10,Clean study table,Organise books and notes on the table.,Personal,Low,2026-12-04,Completed,2026-12-03

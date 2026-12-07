@@ -1,0 +1,8 @@
+1
+Submit DBMS assignment
+Write SQL queries for the lab record.
+Academic
+High
+2026-12-15
+Pending
+8

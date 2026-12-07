@@ -1,0 +1,33 @@
+Welcome to the Productivity Management System!
+Error: the data file has the wrong columns.
+Missing columns: task_id, description, category, due_date, status, completed_on
+Starting with an empty task list. Please check data/tasks.csv.
+
+====================================
+     PRODUCTIVITY MANAGEMENT SYSTEM
+====================================
+1. Add New Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Search Task
+6. View Productivity Report
+7. Generate Charts
+8. Exit
+Enter your choice (1-8): 
+--- ALL TASKS ---
+No tasks to display.
+
+====================================
+     PRODUCTIVITY MANAGEMENT SYSTEM
+====================================
+1. Add New Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Search Task
+6. View Productivity Report
+7. Generate Charts
+8. Exit
+Enter your choice (1-8): 
+Thank you for using the Productivity Management System. Goodbye!

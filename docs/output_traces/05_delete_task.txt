@@ -1,0 +1,47 @@
+Welcome to the Productivity Management System!
+Loaded 10 task(s) from data/tasks.csv.
+
+====================================
+     PRODUCTIVITY MANAGEMENT SYSTEM
+====================================
+1. Add New Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Search Task
+6. View Productivity Report
+7. Generate Charts
+8. Exit
+Enter your choice (1-8): 
+--- DELETE TASK ---
+--------------------------------------------------------------------------------------------
+ID   Task Name                   Category   Priority  Due Date     Status       Completed   
+--------------------------------------------------------------------------------------------
+1    Complete Python assignment  Academic   High      2026-12-05   Completed    2026-12-04  
+2    Prepare for Maths test      Academic   High      2026-12-06   Pending                  
+3    Complete ML project         Project    Medium    2026-12-08   In Progress              
+4    Read a book                 Personal   Low       2026-12-10   Pending                  
+5    Revise SQL                  Academic   Medium    2026-12-07   Completed    2026-12-06  
+6    Submit English record       Academic   Low       2026-12-09   Pending                  
+7    Update portfolio website    Project    High      2026-12-12   In Progress              
+8    Morning exercise            Personal   Medium    2026-12-06   Completed    2026-12-06  
+9    Practice DSA problems       Academic   High      2026-12-11   Pending                  
+10   Clean study table           Personal   Low       2026-12-04   Completed    2026-12-03  
+--------------------------------------------------------------------------------------------
+Enter Task ID (or press Enter to cancel): 
+Task 10: Clean study table
+Are you sure you want to delete this task? (y/n): Task deleted successfully.
+
+====================================
+     PRODUCTIVITY MANAGEMENT SYSTEM
+====================================
+1. Add New Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Search Task
+6. View Productivity Report
+7. Generate Charts
+8. Exit
+Enter your choice (1-8): 
+Thank you for using the Productivity Management System. Goodbye!
